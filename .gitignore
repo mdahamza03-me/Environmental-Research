@@ -1,0 +1,18 @@
+# Temporary and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Large data files (review before committing)
+*.zip
+*.7z
+*.rar
